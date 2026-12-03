@@ -315,3 +315,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#111}
 #case-close{transition:background-color .18s ease,color .18s ease}
 #case-close:hover,#case-close:focus-visible{background:#111;color:#fff}
 #case-close:hover span,#case-close:focus-visible span{color:#fff}
+/* Preserve the service-specific colors for both hover and scroll selection. */
+.discipline-node[data-discipline="visual"].selected>button,.discipline-node[data-discipline="visual"]>button:hover{color:#2368d8}
+.discipline-node[data-discipline="animation"].selected>button,.discipline-node[data-discipline="animation"]>button:hover{color:#ff760d}
+.discipline-node[data-discipline="web"].selected>button,.discipline-node[data-discipline="web"]>button:hover{color:#8a00ff}
