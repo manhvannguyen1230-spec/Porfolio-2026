@@ -34,7 +34,7 @@
   window.siteLanguage=language;
   const originals=new WeakMap(),attributeOriginals=new WeakMap();
   const switcher=document.createElement('div');switcher.className='language-switch';switcher.setAttribute('role','group');
-  switcher.innerHTML='<button type="button" data-lang="vi" lang="vi" aria-label="Tiếng Việt" title="Tiếng Việt"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#da251d" d="M0 0h30v20H0z"/><path fill="#ffdf00" d="m15 3 1.65 5.08H22l-4.33 3.14L19.32 16 15 12.86 10.68 16l1.65-4.78L8 8.08h5.35z"/></svg></button><button type="button" data-lang="en" lang="en" aria-label="English" title="English"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#c8102e" stroke-width="1.5" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="3.5" d="M15 0v20M0 10h30"/></svg></button>';
+  switcher.innerHTML='<button type="button" data-lang="vi" lang="vi" aria-label="Tiếng Việt" title="Tiếng Việt"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#da251d" d="M0 0h30v20H0z"/><path fill="#ffdf00" d="m15 3 1.65 5.08H22l-4.33 3.14L19.32 16 15 12.86 10.68 16l1.65-4.78L8 8.08h5.35z"/></svg></button><button type="button" data-lang="en" lang="en" aria-label="English" title="English"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#c8102e" stroke-width="1.5" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="3.5" d="M15 0v20M0 10h30"/></svg></button>';
   const navActions=document.createElement('div');navActions.className='nav-actions';
   document.querySelector('.nav').insertBefore(navActions,document.querySelector('.menu-toggle'));
   navActions.append(switcher,document.querySelector('.nav-contact'));
@@ -71,4 +71,5 @@
   new MutationObserver(records=>{if(records.some(record=>record.type==='childList'))translate();}).observe(document.querySelector('main'),{childList:true,subtree:true});
   translate();
 })();
+
 
