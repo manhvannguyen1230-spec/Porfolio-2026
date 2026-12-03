@@ -294,3 +294,24 @@ html[lang="vi"] .language-switch::before{transform:translateX(0)}
 #home::before{background-image:url('assets/images/home-waves.svg?v=5');opacity:.16;filter:none}
 
 #home::before{opacity:.14}
+/* Black hover treatment for action buttons. */
+.pill-link,.nav-contact,.feature-controls button,.filters button,.menu-toggle,.case-bottom button{transition:background-color .2s,color .2s,border-color .2s}
+.pill-link:hover,.nav-contact:hover,.feature-controls button:not(:disabled):hover,.filters button:hover,.menu-toggle:hover,.case-bottom button:hover{background:#111;color:#fff;border-color:#111}
+.nav-contact:hover .contact-dot{color:#111;background:#fff}
+/* Consistent black hover accents across navigation and interactive content. */
+.nav nav>a:not(.nav-contact):hover,.text-link:hover,.contact-email a:hover,footer a:hover,.archive-card:hover h3,.orbit-card:hover,.discipline-node>button:hover,.discipline-node.selected>button,summary:hover,.contact-link:hover{color:#111}
+.discipline-node[data-discipline="visual"].selected>button,.discipline-node[data-discipline="animation"].selected>button,.discipline-node[data-discipline="web"].selected>button{color:#111}
+.contact-link:hover .contact-ring{border-color:#111}
+.orbit-card:hover::after{background:#111;color:#fff}
+.language-switch button:hover{background:#111;box-shadow:0 0 0 1px #111;opacity:1}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#111}
+/* Visible hover states for the main navigation links. */
+.nav nav>a:not(.nav-contact){padding:9px 14px;border-radius:24px;transition:background-color .18s ease,color .18s ease}
+.nav nav>a:not(.nav-contact):hover,.nav nav>a:not(.nav-contact):focus-visible{background:#111;color:#fff}
+.nav nav{gap:8px}
+@media(max-width:900px){.nav nav{gap:4px}.nav nav>a:not(.nav-contact){padding:8px 10px}}
+
+.case-bottom{background:#111;color:#fff}.case-bottom button{color:#fff}
+#case-close{transition:background-color .18s ease,color .18s ease}
+#case-close:hover,#case-close:focus-visible{background:#111;color:#fff}
+#case-close:hover span,#case-close:focus-visible span{color:#fff}
