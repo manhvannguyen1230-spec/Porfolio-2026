@@ -168,6 +168,26 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:var(--v
 
 /* Keep the animated hero on inexpensive compositor layers. */
 /* Three scroll stages with hover previews on the same sticky artwork. */
+.experience-company{width:100%;border:0;border-bottom:1px solid #ddd;background:transparent;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:background .25s,color .25s,padding .3s}
+.experience-company .experience-company-name{display:flex;align-items:center;gap:20px;text-align:left;min-width:0}
+.experience-company-name img{width:84px;height:38px;object-fit:contain;flex-shrink:0}
+.experience-company-name strong{font-size:22px;font-weight:500;line-height:1.3;color:#111}
+.experience-company .experience-role{text-align:left}
+.experience-company.experience-active .experience-company-name strong{color:#fff}
+.experience-company .experience-role,.experience-company .experience-date{color:#777;font-size:15px}
+.experience-company.experience-active{background:#111;color:#fff;padding-left:18px;padding-right:18px}
+.experience-company.experience-active .experience-role,.experience-company.experience-active .experience-date{color:#fff}
+.experience-company.experience-active .experience-company-name img{filter:brightness(0) invert(1)}
+.experience-preview{position:fixed;z-index:90;width:min(420px,calc(100vw - 24px));padding:26px;background:#fff;color:#111;border:1px solid #ddd;box-shadow:0 20px 65px #0002;border-radius:4px;pointer-events:none;opacity:0;transform:translateY(12px) rotate(-2deg) scale(.96);transition:opacity .18s,transform .3s cubic-bezier(.16,1,.3,1);max-height:calc(100svh - 24px);overflow:auto}
+.experience-preview.is-visible{opacity:1;transform:translateY(0) rotate(0) scale(1)}
+.experience-preview[hidden]{display:none}
+.experience-preview-logo{height:64px;display:flex;align-items:center;justify-content:flex-start;margin-bottom:16px}
+.experience-preview-logo img{max-width:180px;max-height:64px;object-fit:contain}
+.experience-preview-role{font-size:13px;color:#777;margin:0 0 16px}
+.experience-preview ul{padding-left:18px;margin:0;display:grid;gap:11px;font-size:14px;line-height:1.55}
+@media(max-width:900px){.experience-company-name{gap:12px}.experience-company-name img{width:65px}.experience-company-name strong{font-size:18px}}
+@media(max-width:600px){.experience-company{padding:22px 0}.experience-company .experience-company-name{gap:16px}.experience-company .experience-role,.experience-company .experience-date{text-align:left}.experience-preview{padding:20px}.experience-preview ul{font-size:13px;gap:8px}.experience-preview-logo{height:45px}.experience-preview-logo img{max-height:45px}}
+@media(prefers-reduced-motion:reduce){.experience-company,.experience-preview{transition:none;transform:none}}
 .language-switch{display:inline-flex;align-items:center;gap:3px;padding:4px;background:#eee;border-radius:24px;flex-shrink:0;margin-left:16px}
 .language-switch button{border:0;background:transparent;border-radius:20px;padding:7px 10px;font-size:12px;line-height:1.2;color:#666}
 .language-switch button[aria-pressed="true"]{background:#111;color:white}
@@ -209,3 +229,28 @@ html[lang="vi"] .discipline-node>button{font-size:clamp(30px,3.4vw,51px)}
 .orbit-card:hover{box-shadow:none}
 .hero-signature{contain:layout style}
 .hero-center{will-change:translate}
+/* Compact experience rows; hover does not move the surrounding layout. */
+.experience .experience-row{grid-template-columns:minmax(290px,1.25fr) minmax(160px,.8fr) minmax(255px,1fr);gap:24px;align-items:center;min-height:88px;padding:22px 16px;border-bottom-color:#e8e8e8}
+.experience .experience-company{transition:background .2s ease,color .2s ease;border-radius:8px}
+.experience-company .experience-company-name{gap:18px;color:#111}
+.experience-company-name img{width:64px;height:30px}
+.experience-company-name strong{font-size:20px;letter-spacing:-.025em}
+.experience-company .experience-role,.experience-company .experience-date{font-size:13px;line-height:1.5}
+.experience-company .experience-date{white-space:nowrap}
+.experience .experience-company.experience-active{padding:22px 16px;background:#111}
+.experience-preview{width:min(390px,calc(100vw - 24px));padding:24px;border-color:#ededed;border-radius:16px;box-shadow:0 16px 50px #00000014;transform:translateY(8px) scale(.985);transition:opacity .16s ease,transform .22s cubic-bezier(.2,.8,.2,1)}
+.experience-preview.is-visible{transform:translateY(0) scale(1)}
+.experience-preview-logo{height:40px;margin-bottom:14px}
+.experience-preview-logo img{max-width:135px;max-height:40px}
+.experience-preview-role{padding-bottom:14px;border-bottom:1px solid #eee;margin-bottom:16px;font-size:12px}
+.experience-preview ul{font-size:13px;line-height:1.6;gap:10px;padding-left:16px}
+@media(max-width:1050px){.experience .experience-row{grid-template-columns:minmax(250px,1.2fr) minmax(130px,.7fr) minmax(220px,1fr);gap:16px}.experience-company-name strong{font-size:18px}.experience-company .experience-date{font-size:12px}}
+@media(max-width:760px){.experience .experience-row{grid-template-columns:1fr auto;gap:8px 16px;padding:20px 12px}.experience-company .experience-company-name{grid-column:1/-1;gap:14px}.experience-company-name img{width:56px;height:28px}.experience-company .experience-role{text-align:left;padding-left:70px}.experience-company .experience-date{text-align:right;font-size:11px}.experience .experience-company.experience-active{padding:20px 12px}.experience-preview{padding:20px}.experience .experience-row:not(.experience-company){grid-template-columns:1fr}.experience .experience-row:not(.experience-company)>span{text-align:left}}
+@media(prefers-reduced-motion:reduce){.experience .experience-company,.experience-preview{transition:none;transform:none}}
+.education{margin-top:64px}
+.experience .education .section-top{margin-bottom:20px}
+.experience .education .experience-row{grid-template-columns:minmax(290px,1.25fr) minmax(160px,.8fr) minmax(255px,1fr)}
+@media(max-width:1050px){.experience .education .experience-row{grid-template-columns:minmax(250px,1.2fr) minmax(130px,.7fr) minmax(220px,1fr)}}
+@media(max-width:760px){.education{margin-top:44px}.experience .education .experience-row{grid-template-columns:1fr;gap:8px}.education .experience-row p{margin:0}.experience .education .experience-row>span{text-align:left}}
+.experience-preview{width:min(460px,calc(100vw - 24px));pointer-events:auto;overscroll-behavior:contain}
+.experience-preview li::marker{color:#999}
