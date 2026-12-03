@@ -1,0 +1,7 @@
+Ray — vivid violet T-shirt minimalist 3D portrait
+Mode: built-in image_gen edit.
+Image: assets/images/ray-about-vivid-purple.png
+Reference: assets/images/ray-about-deep-purple.png
+
+Final prompt:
+Change ONLY the dark purple T-shirt to a vivid highly saturated electric violet, base color #8A00FF. It must be bright and richly saturated, not dark aubergine or muted periwinkle. Keep the matte soft 3D lighting and subtle shading. Preserve the character's black hair, black glasses, face, eyes, smile, pose, exact composition and transparent background. No other changes.

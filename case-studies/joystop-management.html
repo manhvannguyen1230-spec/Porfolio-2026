@@ -1,0 +1,71 @@
+<article class="project-page" lang="vi">
+  <header class="project-hero">
+    <div class="project-hero__meta"><span class="project-badge">Case Study</span><span class="project-category">Thiết kế sản phẩm · Hệ thống quản trị</span></div>
+    <h1 class="project-hero-title">JoyStop Management System</h1>
+    <p class="project-hero-subtitle">Kết nối quản lý sản phẩm, cửa hàng và trải nghiệm đặt món.</p>
+    <p>Nền tảng quản trị hỗ trợ JoyStop thiết lập menu, xử lý đơn hàng và triển khai chương trình ưu đãi cho nhiều thương hiệu, địa điểm.</p>
+  </header>
+  <div class="project-hero-banner"><div class="project-hero-banner__image"><img src="assets/images/Joystop management/Herobanner joystop Management System.avif" alt="Tổng quan JoyStop Management System" class="project-hero-banner__img"></div></div>
+  <section class="project-overview">
+    <h2>Tổng quan dự án</h2>
+    <div class="project-overview__grid">
+      <div class="project-overview__item"><span class="project-overview__label">Khách hàng</span><span class="project-overview__value">Roll’D / JoyStop</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Nền tảng</span><span class="project-overview__value">Web</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Phạm vi</span><span class="project-overview__value">Sản phẩm, menu, đơn hàng, marketing và cấu hình hệ thống</span></div>
+    </div>
+  </section>
+  <section class="project-section">
+    <h2>Bối cảnh và bài toán</h2>
+    <p>Trải nghiệm đặt món của khách phụ thuộc vào nhiều cấu hình phía sau: món nào được bán, có thể tùy chỉnh ra sao, cửa hàng nào phục vụ và ưu đãi nào được áp dụng.</p>
+    <p>Thách thức là tổ chức các nghiệp vụ này thành một hệ thống mà người vận hành có thể quản lý theo từng phần, đồng thời hiểu được mối liên hệ giữa chúng.</p>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Sitemap.avif" alt="Sitemap các nhóm nghiệp vụ trong JoyStop Management System" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>1. Quản lý cấu trúc sản phẩm</h2>
+    <p>Hệ thống tổ chức món ăn theo mạch <strong>Item → Product → Category → Bundle</strong>: từ thành phần, món hoàn chỉnh và nhóm món đến các gói kết hợp.</p>
+    <p>Quản lý từ item tạo cơ sở theo dõi chi phí thành phần và giá vốn sản phẩm. Ở các lớp tiếp theo, người vận hành thiết lập biến thể, nhóm tùy chỉnh, giá và quy tắc lựa chọn trong bundle.</p>
+    <p><strong>Quyết định thiết kế:</strong> tách các lớp dữ liệu để hỗ trợ tái sử dụng, đồng thời giữ rõ liên kết khi xây dựng món và gói bán hàng.</p>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Customised Items .avif" alt="Quản lý item và các nhóm tùy chỉnh liên kết" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Product 2.avif" alt="Thiết lập sản phẩm, biến thể và nhóm tùy chỉnh" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Categories Management .avif" alt="Quản lý category và các sản phẩm liên kết" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Meal Bundle .avif" alt="Cấu hình bundle và các nhóm lựa chọn món" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>2. Quản lý menu cho nhiều cửa hàng</h2>
+    <p>Menu cần phản ánh đúng thương hiệu, sản phẩm và phạm vi phục vụ của từng địa điểm.</p>
+    <p>Thiết kế sử dụng <strong>master menu kết hợp điều chỉnh theo cửa hàng</strong>, giúp tổ chức cấu hình dùng chung và những khác biệt tại địa phương. Các trạng thái bản nháp, đang hoạt động và có lịch áp dụng hỗ trợ theo dõi vòng đời menu.</p>
+    <p><strong>Quyết định thiết kế:</strong> đặt phạm vi cửa hàng và trạng thái menu vào luồng quản lý để người vận hành biết cấu hình đang được sử dụng ở đâu.</p>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Menu.jpg" alt="Master menu, trạng thái và cửa hàng áp dụng" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>3. Quản lý đơn hàng</h2>
+    <p>Module Order Management là điểm nối giữa đơn khách đặt trên ứng dụng và quy trình xử lý tại cửa hàng.</p>
+    <p>Trong phạm vi MVP, thiết kế tập trung vào các trạng thái đơn và thao tác vận hành cơ bản, có liên hệ với quy trình POS.</p>
+    <p><strong>Quyết định thiết kế:</strong> tổ chức thông tin theo tiến trình xử lý để người vận hành nhận biết tình trạng đơn và bước cần thực hiện tiếp theo.</p>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Order Management .avif" alt="Theo dõi và xử lý đơn hàng JoyStop" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>4. Quản lý chiến dịch và ưu đãi</h2>
+    <p>Marketing được chia thành hai phần liên kết:</p>
+    <ul class="project-list">
+      <li><strong>Campaign:</strong> nội dung và cách giới thiệu chương trình.</li>
+      <li><strong>Voucher:</strong> giá trị ưu đãi và điều kiện áp dụng.</li>
+    </ul>
+    <p>Người quản trị có thể cấu hình thời gian, cửa hàng, đối tượng, sản phẩm, giới hạn sử dụng và quy tắc cộng dồn.</p>
+    <p><strong>Quyết định thiết kế:</strong> phân biệt nội dung truyền thông với logic ưu đãi, giúp người vận hành thiết lập từng phần và kết nối chúng trong cùng chương trình.</p>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Campaign.avif" alt="Thiết lập nội dung, thời gian và phạm vi chiến dịch" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Joystop management/Voucher.avif" alt="Cấu hình giá trị, điều kiện và giới hạn voucher" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>5. Cấu hình cửa hàng, người dùng và quyền truy cập</h2>
+    <p>Hệ thống còn tổ chức các nhóm quản lý cửa hàng, tài khoản, vai trò, quyền truy cập và tích hợp.</p>
+    <p>Đây là lớp cấu hình hỗ trợ vận hành nhiều địa điểm và phân chia trách nhiệm giữa những người sử dụng hệ thống.</p>
+    <p><strong>Hướng thiết kế:</strong> tách cấu hình nền tảng khỏi các tác vụ sản phẩm, đơn hàng và marketing để giữ cấu trúc điều hướng rõ ràng.</p>
+    <p>Nhóm Configuration trong sitemap bao gồm Store Management, User Management, Role/Permission Management và Integration Management.</p>
+  </section>
+  <section class="project-section">
+    <h2>Đầu ra và bài học</h2>
+    <p>Giai đoạn đầu xác định cấu trúc quản trị và bộ màn hình cho sản phẩm, menu, đơn hàng, marketing cùng các nhóm cấu hình. Theo tài liệu, dự án chưa ra mắt tại thời điểm ghi nhận nên chưa có kết quả vận hành sau triển khai.</p>
+    <p class="project-lead">Giá trị thiết kế nằm ở việc kết nối các nghiệp vụ trong cùng hệ thống: cấu hình sản phẩm tạo nên menu, menu phục vụ đặt hàng, ưu đãi tác động đến đơn và quyền truy cập phân chia trách nhiệm vận hành.</p>
+  </section>
+</article>

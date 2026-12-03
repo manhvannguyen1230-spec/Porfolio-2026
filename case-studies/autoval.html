@@ -1,0 +1,81 @@
+<article class="project-page" lang="vi">
+  <header class="project-hero">
+    <div class="project-hero__meta"><span class="project-badge">Case Study</span><span class="project-category">Thiết kế sản phẩm · Automotive</span></div>
+    <h1 class="project-hero-title">AutoVal</h1>
+    <p class="project-hero-subtitle">Kết nối các bên trong quy trình định giá và giao dịch xe.</p>
+    <p>Nền tảng hỗ trợ đại lý tiếp nhận thông tin xe, phối hợp định giá, phê duyệt giá và tiếp tục giao dịch hoặc đấu giá.</p>
+  </header>
+  <div class="project-hero-banner"><div class="project-hero-banner__image"><img src="assets/images/Autoval/AutoVal app hero banner.webp" alt="Tổng quan nền tảng AutoVal" class="project-hero-banner__img"></div></div>
+  <section class="project-overview">
+    <h2>Tổng quan dự án</h2>
+    <div class="project-overview__grid">
+      <div class="project-overview__item"><span class="project-overview__label">Khách hàng</span><span class="project-overview__value">AutoVal</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Thị trường</span><span class="project-overview__value">Australia</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Nền tảng</span><span class="project-overview__value">Web / Mobile</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Người dùng</span><span class="project-overview__value">Khách bán xe, nhân viên bán hàng, quản lý và người định giá</span></div>
+    </div>
+  </section>
+  <section class="project-section">
+    <h2>Bối cảnh và bài toán</h2>
+    <p>Một yêu cầu định giá xe đi qua nhiều người. Khách cung cấp thông tin, nhân viên tiếp nhận, quản lý kiểm tra và phân công, người định giá đánh giá xe trước khi mức giá cuối được xác nhận.</p>
+    <p>Quy trình có thể quay lại bước trước khi thông tin sai, cần định giá lại hoặc khách không đồng ý với báo giá.</p>
+    <p class="project-lead">Thách thức thiết kế là giúp mỗi bên hiểu hồ sơ đang ở đâu, ai chịu trách nhiệm và cần làm gì tiếp theo.</p>
+    <div class="project-section__image"><img src="assets/images/Autoval/Key Finndings & Insights.webp" alt="Các vai trò, trạng thái hồ sơ và điểm bàn giao trong AutoVal" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>1. Thu thập hồ sơ xe theo từng bước</h2>
+    <p>Thông tin đầu vào là cơ sở để đại lý xem xét và tiếp tục định giá.</p>
+    <p>Luồng được chia thành bốn bước: thêm xe, tải ảnh theo góc yêu cầu, bổ sung thông tin xe và thông tin liên hệ.</p>
+    <p>Cách tổ chức này giúp người gửi tập trung vào từng nhóm dữ liệu, đồng thời tạo cấu trúc hồ sơ cho các bên kiểm tra ở những bước sau.</p>
+    <p><strong>Quyết định thiết kế:</strong> chia việc cung cấp thông tin thành các phần rõ ràng, gắn dữ liệu xe với người liên hệ trong cùng yêu cầu.</p>
+    <div class="project-section__image"><img src="assets/images/Autoval/Add the vehicle.png" alt="Luồng thêm xe, tải ảnh và cung cấp thông tin" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Autoval/Add the vehicle web.webp" alt="Gửi hồ sơ xe trên giao diện web" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>2. Phân chia trách nhiệm giữa bốn vai trò</h2>
+    <p>Mỗi vai trò tham gia vào một phần khác nhau của hồ sơ:</p>
+    <ul class="project-list">
+      <li><strong>Khách hàng:</strong> cung cấp thông tin xe và phản hồi đề nghị giao dịch.</li>
+      <li><strong>Nhân viên bán hàng:</strong> tiếp nhận yêu cầu, phối hợp xử lý và trao đổi với khách.</li>
+      <li><strong>Quản lý:</strong> kiểm tra, phân công và xác nhận mức giá cuối.</li>
+      <li><strong>Người định giá:</strong> kiểm tra tình trạng xe và nhập kết quả đánh giá.</li>
+    </ul>
+    <p><strong>Quyết định thiết kế:</strong> xây dựng luồng theo trách nhiệm thực tế, để cùng một hồ sơ có thể chuyển tiếp giữa các bên mà vẫn giữ ngữ cảnh.</p>
+  </section>
+  <section class="project-section">
+    <h2>3. Tách kết quả định giá khỏi giá được phê duyệt</h2>
+    <p>Kết quả do người định giá nhập cần được quản lý xem xét trước khi trở thành mức giá cuối để tiếp tục giao dịch.</p>
+    <p>Thiết kế thể hiện các bước nhập giá, kiểm tra và xác nhận riêng biệt. Quy trình cũng có thể lặp lại việc định giá khi cần.</p>
+    <p><strong>Quyết định thiết kế:</strong> phân biệt đánh giá chuyên môn với quyết định thương mại cuối cùng, làm rõ người có trách nhiệm tại từng bước.</p>
+    <div class="project-section__image"><img src="assets/images/Autoval/Valuation Flow.png" alt="Luồng định giá theo vai trò từ tiếp nhận hồ sơ đến phê duyệt giá cuối" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>4. Xử lý hồ sơ bị trả lại và giao dịch không thành công</h2>
+    <p>Luồng được xem xét ở cả tình huống thuận lợi và phát sinh vấn đề.</p>
+    <p>Khi quản lý từ chối vì thông tin sai, nhân viên bán hàng kiểm tra, cập nhật và gửi lại. Khi khách không chấp nhận báo giá, nhân viên ghi nhận nguyên nhân giao dịch không tiếp tục.</p>
+    <p><strong>Quyết định thiết kế:</strong> tạo đường xử lý tiếp theo cho từng trường hợp, thay vì kết thúc hồ sơ bằng một trạng thái “thất bại” chung.</p>
+    <div class="project-section__image"><img src="assets/images/Autoval/Happy case.webp" alt="Kịch bản hồ sơ được phê duyệt và khách đồng ý giao dịch" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Autoval/Risk Cases.webp" alt="Kịch bản hồ sơ bị trả lại, sửa thông tin và khách từ chối báo giá; ma trận thông báo theo vai trò" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>5. Gửi thông báo theo trách nhiệm xử lý</h2>
+    <p>Những thay đổi như yêu cầu mới, hồ sơ bị từ chối, giá được cập nhật hoặc giao dịch không thành công cần đến đúng người.</p>
+    <p>Ma trận thông báo xác định vai trò nhận thông tin theo từng sự kiện. Ví dụ, hồ sơ bị trả lại cần báo cho người có trách nhiệm sửa; giá cuối được xác nhận cần đến người tiếp tục trao đổi với khách.</p>
+    <p><strong>Quyết định thiết kế:</strong> dùng thông báo như một phần của việc bàn giao công việc, gắn sự kiện với người cần phản hồi.</p>
+  </section>
+  <section class="project-section">
+    <h2>6. Tiếp tục giao dịch và đấu giá</h2>
+    <p>Sau khi mức giá được xác nhận, hồ sơ có thể tiếp tục sang quy trình trade-in hoặc bán xe.</p>
+    <p>Nền tảng còn có nhánh đấu giá, hỗ trợ xem các phiên, tham gia đặt giá và xử lý lựa chọn người mua. Đây là giai đoạn liên quan đến việc giao dịch xe sau quá trình tiếp nhận và định giá.</p>
+    <p><strong>Quyết định thiết kế:</strong> giữ rõ điểm chuyển giữa định giá, xác nhận giao dịch và đấu giá để người dùng hiểu mình đang tham gia quy trình nào.</p>
+    <div class="project-section__image"><img src="assets/images/Autoval/Auction Feature for Customers.png" alt="Trải nghiệm xem phiên đấu giá và tham gia giao dịch xe" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>Kết quả được ghi nhận</h2>
+    <p>Tài liệu dự án báo cáo hơn <strong>100 giao dịch mỗi tháng</strong> và hơn <strong>150 phiên đấu giá</strong>. Đây là số liệu hoạt động được ghi nhận trong dự án; phạm vi thời gian và cách tính cần được làm rõ trước khi dùng để đánh giá tác động của thiết kế.</p>
+  </section>
+  <section class="project-section">
+    <h2>Điều mình rút ra</h2>
+    <p class="project-lead">Giá trị của AutoVal nằm ở cách điều phối một hồ sơ qua nhiều người và nhiều vòng xử lý. Trạng thái, phân quyền và thông báo cần kết hợp với nhau để mỗi bên biết khi nào cần tiếp nhận, chỉnh sửa hoặc đưa ra quyết định.</p>
+  </section>
+</article>

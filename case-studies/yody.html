@@ -1,0 +1,107 @@
+<article class="project-page" lang="vi">
+  <header class="project-hero">
+    <div class="project-hero__meta"><span class="project-badge">Case Study</span><span class="project-category">Thiết kế sản phẩm · Công cụ nội bộ</span></div>
+    <h1 class="project-hero-title">Yody Internal App</h1>
+    <p class="project-hero-subtitle">Kết nối công việc tại cửa hàng, từ tư vấn đến thanh toán.</p>
+    <p>Ứng dụng nội bộ trên điện thoại hỗ trợ nhân viên Yody tra cứu sản phẩm, kiểm tra tồn kho, tư vấn ưu đãi và chuẩn bị đơn hàng trước khi chuyển đến thu ngân.</p>
+  </header>
+  <div class="project-hero-banner"><div class="project-hero-banner__image"><img src="assets/images/Yody/Herobanner yody.webp" alt="Tổng quan ứng dụng nội bộ Yody" class="project-hero-banner__img"></div></div>
+  <section class="project-overview">
+    <h2>Tổng quan dự án</h2>
+    <div class="project-overview__grid">
+      <div class="project-overview__item"><span class="project-overview__label">Vai trò</span><span class="project-overview__value">UX/UI Designer</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Khách hàng</span><span class="project-overview__value">Yody</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Nền tảng</span><span class="project-overview__value">Mobile</span></div>
+      <div class="project-overview__item"><span class="project-overview__label">Người dùng</span><span class="project-overview__value">Nhân viên tư vấn, thu ngân và quản lý cửa hàng</span></div>
+    </div>
+  </section>
+  <section class="project-section">
+    <h2>Bối cảnh</h2>
+    <p>Trong một ca làm, nhân viên cửa hàng liên tục chuyển giữa nhiều công việc: tìm sản phẩm khách cần, kiểm tra tình trạng hàng, tư vấn lựa chọn và phối hợp hoàn tất đơn.</p>
+    <p>Các công việc này có mối liên hệ trực tiếp. Thông tin hàng hóa ảnh hưởng đến nội dung tư vấn. Sản phẩm và ưu đãi khách đã chọn cần được chuyển đầy đủ đến thu ngân. Hoạt động bán hàng cũng cần được ghi nhận để quản lý theo dõi kết quả tại cửa hàng.</p>
+    <p>Dự án hướng đến một không gian làm việc trên điện thoại, giúp nhân viên xử lý các tác vụ ngay trong quá trình phục vụ khách và duy trì thông tin xuyên suốt đến bước thanh toán.</p>
+    <div class="project-section__image"><img src="assets/images/Yody/Introduction project.webp" alt="Không gian làm việc trên điện thoại dành cho nhân viên Yody" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>Bài toán thiết kế</h2>
+    <p class="project-lead">Giúp nhân viên chủ động phục vụ khách và phối hợp công việc giữa các vai trò.</p>
+    <p>Ứng dụng có phạm vi rộng, từ hàng hóa, bán hàng đến báo cáo và thu nhập. Thách thức thiết kế nằm ở cách kết nối những chức năng đó với công việc thực tế tại cửa hàng.</p>
+    <p>Mình tập trung vào ba mối liên hệ:</p>
+    <ul class="project-list">
+      <li><strong>Hàng hóa và tư vấn:</strong> giúp nhân viên tìm đúng thông tin để trả lời nhu cầu của khách.</li>
+      <li><strong>Tư vấn và thanh toán:</strong> cho phép nhân viên chuẩn bị sản phẩm, khách hàng và ưu đãi trong đơn trước khi bàn giao cho thu ngân.</li>
+      <li><strong>Hoạt động và quản lý:</strong> tổ chức việc ghi nhận, theo dõi dữ liệu phù hợp với trách nhiệm của từng vai trò.</li>
+    </ul>
+  </section>
+  <section class="project-section">
+    <h2>Hiểu quy trình trước khi thiết kế màn hình</h2>
+    <p>Mình sử dụng sơ đồ nghiệp vụ để làm rõ quy trình bán hàng offline, online và các trạng thái tồn kho.</p>
+    <p class="project-lead">Số hàng đang có không đồng nghĩa với số hàng có thể bán.</p>
+    <p>Tài liệu nghiệp vụ phân biệt hàng đang vận chuyển, chờ nhập và hàng trong kho. Ngay trong kho cũng có những nhóm khác nhau: có thể bán, đang giao dịch, tạm giữ hoặc hàng lỗi.</p>
+    <p>Sự phân biệt này định hướng cách tổ chức thông tin sản phẩm. Khi tư vấn, nhân viên cần hiểu khả năng đáp ứng nhu cầu của khách, thay vì chỉ nhìn một con số tổng tồn.</p>
+    <div class="project-section__images-grid">
+      <div class="project-section__image"><img src="assets/images/Yody/Bussiness flow 1.png" alt="Sơ đồ quy trình bán hàng offline và online" class="project-section__img" loading="lazy"></div>
+      <div class="project-section__image"><img src="assets/images/Yody/Bussiness flow 2.png" alt="Phân biệt các trạng thái tồn kho và hàng có thể bán" class="project-section__img" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="project-section">
+    <h2>1. Tra cứu thông tin ngay trong lúc tư vấn</h2>
+    <p>Quét mã là điểm truy cập nhanh vào thông tin sản phẩm, giá và chương trình khuyến mãi.</p>
+    <p>Nhân viên có thể bắt đầu từ chính món hàng đang cầm trên tay để tra cứu và tiếp tục cuộc tư vấn. Thông tin sản phẩm và tình trạng hàng hỗ trợ họ trả lời các câu hỏi của khách, kiểm tra lựa chọn phù hợp và chuẩn bị bước tiếp theo.</p>
+    <p>Luồng cũng bao gồm trường hợp quét không thành công. Người dùng có thể thử lại hoặc nhập mã thủ công để tiếp tục công việc.</p>
+    <p><strong>Quyết định thiết kế:</strong> đặt thao tác tra cứu gần với tình huống sử dụng tại cửa hàng và cung cấp đường đi thay thế khi quét mã gặp lỗi.</p>
+    <div class="project-section__image"><img src="assets/images/Yody/Scan Screen .webp" alt="Quét mã sản phẩm, thử lại và nhập mã thủ công" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>2. Vừa tư vấn, vừa chuẩn bị đơn hàng cho khách</h2>
+    <p>Luồng YOscan cho phép nhân viên tạo đơn trên điện thoại, thêm sản phẩm, thông tin khách hàng, voucher và ghi chú ngay trong quá trình phục vụ.</p>
+    <p>Khi khách lựa chọn sản phẩm, nhân viên có thể đưa sản phẩm đó vào đơn và tiếp tục bổ sung các thông tin cần thiết. Đơn hàng được hình thành cùng cuộc tư vấn, thay vì dồn toàn bộ thao tác tạo đơn về quầy thanh toán.</p>
+    <p><strong>Luồng chính:</strong> Tạo đơn → thêm sản phẩm → bổ sung khách hàng và ưu đãi → bàn giao thanh toán.</p>
+    <p>Cách tổ chức này giúp phần việc của nhân viên tư vấn nối trực tiếp với phần việc của thu ngân trên cùng một đơn hàng.</p>
+    <div class="project-section__image"><img src="assets/images/Yody/Scan Go Feature .png" alt="Luồng YOscan từ tạo đơn đến bàn giao thanh toán" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Yody/Scan Go Feature screen 1.webp" alt="Các màn hình chuẩn bị đơn hàng trên điện thoại" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>3. Tư vấn và áp dụng ưu đãi ngay tại chỗ</h2>
+    <p>Ưu đãi và voucher là một phần của cuộc tư vấn mua hàng. Nhân viên cần có khả năng giới thiệu chương trình phù hợp và đưa ưu đãi khách đã chọn vào đơn ngay khi đang phục vụ.</p>
+    <p>Trong luồng tạo đơn, nhân viên tư vấn có thể tìm hoặc nhập voucher và áp dụng trực tiếp vào đơn hàng. Nhờ đó, họ vừa tư vấn sản phẩm, vừa giải thích ưu đãi và chuẩn bị đơn cho khách trên điện thoại.</p>
+    <p>Khi chuyển đến quầy thanh toán, đơn đã có sẵn sản phẩm và ưu đãi được chọn. <strong>Mục tiêu là chia sẻ công việc chuẩn bị đơn với nhân viên tư vấn, giảm tải áp lực cho thu ngân và để thu ngân tập trung vào xác nhận, thanh toán.</strong></p>
+    <div class="project-section__image"><img src="assets/images/Yody/Scan Go Feature screen 2.webp" alt="Thông tin và thao tác trong quá trình chuẩn bị đơn YOscan" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>4. Bàn giao đơn hàng giữa nhân viên tư vấn và thu ngân</h2>
+    <p>Nhân viên tư vấn và thu ngân cùng tham gia vào một đơn hàng nhưng đảm nhiệm những phần việc khác nhau.</p>
+    <p>Với nhân viên tư vấn, đơn đã chuẩn bị được chuyển thành barcode. Thu ngân quét mã để tiếp nhận đơn và tiếp tục thanh toán. Thông tin đã nhập trong quá trình tư vấn được giữ lại khi chuyển người xử lý.</p>
+    <p>Luồng cũng thể hiện trường hợp mã hết hạn và đường quay lại xử lý đơn.</p>
+    <p>Với vai trò thu ngân, người dùng có thể đi tiếp qua các bước xác nhận với khách, nhập số tiền và chọn phương thức thanh toán.</p>
+    <p><strong>Quyết định thiết kế:</strong> phân chia thao tác theo vai trò nhưng duy trì thông tin trên cùng một luồng đơn hàng, từ tư vấn đến hoàn tất giao dịch.</p>
+    <div class="project-section__image"><img src="assets/images/Yody/Scan Go Feature screen 3.webp" alt="Các màn hình tiếp tục xử lý đơn và thanh toán" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>5. Tập hợp thông tin phục vụ công việc hằng ngày</h2>
+    <p>Bên cạnh luồng tư vấn và bán hàng, ứng dụng còn có các nhóm thông tin hỗ trợ:</p>
+    <ul class="project-list">
+      <li><strong>Sản phẩm:</strong> tra cứu tình trạng hàng và chương trình khuyến mãi.</li>
+      <li><strong>Báo cáo:</strong> xem dữ liệu doanh thu, nhân viên và các chỉ số liên quan.</li>
+      <li><strong>Thu nhập:</strong> theo dõi các khoản như giờ làm, thưởng và hoa hồng.</li>
+    </ul>
+    <p>Các nhóm chức năng được tập hợp trong cùng ứng dụng để phục vụ nhu cầu của nhân viên và quản lý trong công việc hằng ngày.</p>
+    <div class="project-section__images-grid">
+      <div class="project-section__image"><img src="assets/images/Yody/Product screen 1.webp" alt="Tra cứu thông tin và tình trạng sản phẩm" class="project-section__img" loading="lazy"></div>
+      <div class="project-section__image"><img src="assets/images/Yody/Product screen 2.webp" alt="Thông tin sản phẩm và chương trình khuyến mãi" class="project-section__img" loading="lazy"></div>
+    </div>
+    <div class="project-section__image"><img src="assets/images/Yody/Report Screen .webp" alt="Báo cáo hoạt động cửa hàng" class="project-section__img" loading="lazy"></div>
+    <div class="project-section__image"><img src="assets/images/Yody/Payroll screen .webp" alt="Thông tin thu nhập của nhân viên" class="project-section__img" loading="lazy"></div>
+  </section>
+  <section class="project-section">
+    <h2>Đầu ra của dự án</h2>
+    <p>Bộ thiết kế bao gồm các luồng tra cứu hàng hóa, tạo đơn, áp dụng ưu đãi và bàn giao thanh toán, cùng các màn hình báo cáo và thông tin nhân viên.</p>
+    <p>Điểm xuyên suốt của giải pháp là cho phép nhân viên tư vấn tham gia sâu hơn vào quá trình chuẩn bị đơn. Sản phẩm, thông tin khách hàng và ưu đãi được bổ sung trong lúc phục vụ, trước khi đơn chuyển đến thu ngân.</p>
+    <p>Tài liệu dự án ghi nhận hoạt động sử dụng trong giai đoạn đầu triển khai. Case study hiện chưa có phép đo trước–sau đủ rõ để định lượng mức giảm thời gian xử lý hoặc khối lượng công việc tại quầy.</p>
+  </section>
+  <section class="project-section">
+    <h2>Điều mình rút ra</h2>
+    <p>Thiết kế ứng dụng nội bộ đòi hỏi hiểu rõ công việc được phân chia và chuyển tiếp như thế nào.</p>
+    <p class="project-lead">Trong dự án này, những quyết định quan trọng nằm ở cách phân biệt trạng thái hàng hóa, hỗ trợ nhân viên vừa tư vấn vừa tạo đơn, và giữ thông tin khi bàn giao cho thu ngân. Những chi tiết đó tạo nên sự liên kết giữa các màn hình và quy trình phục vụ khách tại cửa hàng.</p>
+  </section>
+</article>
