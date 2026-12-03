@@ -15,6 +15,11 @@
     'Onboarding Game: Gamifying Financial Onboarding':'Onboarding Game: Hành trình làm quen sản phẩm','Stock Price Board for Gen Z':'Bảng giá chứng khoán cho Gen Z','Yody Internal Mobile App':'Ứng dụng nội bộ Yody','JoyStop: Food Ordering App':'JoyStop: Ứng dụng đặt món','AutoVal: Car Valuation Platform':'AutoVal: Nền tảng định giá xe',
     'Main navigation':'Điều hướng chính','Open menu':'Mở menu','Close case study':'Đóng dự án','Previous project':'Dự án trước','Next project':'Dự án tiếp theo','Explore design disciplines':'Khám phá các chuyên môn','Explore selected projects':'Khám phá dự án tiêu biểu','Selected brands and products':'Thương hiệu và sản phẩm tiêu biểu','Portrait of Ray':'Chân dung Ray','Ray home':'Trang chủ Ray'
   };
+  Object.assign(dictionary,{
+    'UX/UI Designer':'Nhà thiết kế UX/UI',
+    'September 2022 — September 2023':'Tháng 9/2022 — Tháng 9/2023',
+    'February 2021 — September 2022':'Tháng 2/2021 — Tháng 9/2022'
+  });
   let language='en';try{language=localStorage.getItem('ray-language-v2')==='vi'?'vi':'en';}catch{}
   window.siteLanguage=language;
   const originals=new WeakMap(),attributeOriginals=new WeakMap();
